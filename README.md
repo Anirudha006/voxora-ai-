@@ -146,3 +146,11 @@ python -m compileall -q .
 - Multi-speaker lecture diarization labels in the transcript viewer and PDF export.
 - Flashcard spaced-repetition export (Anki `.apkg` / CSV).
 - Multi-user cloud storage sync.
+
+---
+
+## Contributing & License
+
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup and testing guidelines.
+
+Licensed under the [MIT License](LICENSE).
