@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local database & temporary files
+*.db
+*.sqlite
+*.sqlite3
+tmp/
+temp_audio/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

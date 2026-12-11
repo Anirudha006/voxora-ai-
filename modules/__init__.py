@@ -1,0 +1,1 @@
+"""VoiceNotes AI core modules."""
