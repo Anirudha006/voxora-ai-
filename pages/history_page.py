@@ -44,12 +44,12 @@ def render_history_page() -> None:
             st.markdown(
                 f"""
                 <div class="vn-card">
-                    <div style="font-weight:700;font-size:1.05rem;color:#F8FAFC;">{escape(rec.lecture_title)}</div>
-                    <div style="font-size:0.83rem;color:#94A3B8;margin:0.2rem 0 0.45rem 0;">
+                    <div style="font-weight:700;font-size:1.05rem;color:#0F172A;">{escape(rec.lecture_title)}</div>
+                    <div style="font-size:0.83rem;color:#64748B;margin:0.2rem 0 0.45rem 0;">
                         File: {escape(rec.uploaded_filename)} &nbsp;•&nbsp; Saved: {escape(rec.created_at)}
                     </div>
                     <div style="margin-bottom:0.45rem;">{badges}</div>
-                    <div style="font-size:0.88rem;color:#CBD5E1;">{escape(preview)}</div>
+                    <div style="font-size:0.88rem;color:#334155;">{escape(preview)}</div>
                 </div>
                 """,
                 unsafe_allow_html=True,

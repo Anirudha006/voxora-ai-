@@ -71,8 +71,8 @@ def render_dashboard() -> None:
         st.markdown(
             """
             <div class="vn-card">
-                <h4 style="margin-top:0;">Upload Lecture Audio</h4>
-                <p style="color:#94A3B8;font-size:0.9rem;margin-bottom:0.5rem;">
+                <h4 style="margin-top:0;color:#0F172A;">Upload Lecture Audio</h4>
+                <p style="color:#475569;font-size:0.9rem;margin-bottom:0.5rem;">
                     Drag and drop MP3, WAV, M4A, or MP4 audio tracks (up to {max_mb} MB).
                 </p>
             </div>
@@ -98,8 +98,8 @@ def render_dashboard() -> None:
         st.markdown(
             """
             <div class="vn-card">
-                <h4 style="margin-top:0;">Record Audio</h4>
-                <p style="color:#94A3B8;font-size:0.9rem;margin-bottom:0.5rem;">
+                <h4 style="margin-top:0;color:#0F172A;">Record Audio</h4>
+                <p style="color:#475569;font-size:0.9rem;margin-bottom:0.5rem;">
                     Capture live lecture audio directly from your microphone in Kannada or English.
                 </p>
             </div>
@@ -140,8 +140,8 @@ def render_dashboard() -> None:
             st.markdown(
                 f"""
                 <div class="vn-card">
-                    <div style="font-weight:600;font-size:1.05rem;color:#F8FAFC;">{escape(rec.lecture_title)}</div>
-                    <div style="font-size:0.84rem;color:#94A3B8;margin:0.2rem 0 0.5rem 0;">
+                    <div style="font-weight:600;font-size:1.05rem;color:#0F172A;">{escape(rec.lecture_title)}</div>
+                    <div style="font-size:0.84rem;color:#64748B;margin:0.2rem 0 0.5rem 0;">
                         File: {escape(rec.uploaded_filename)} &nbsp;•&nbsp; {escape(rec.created_at)}
                     </div>
                     <div>{badges}</div>

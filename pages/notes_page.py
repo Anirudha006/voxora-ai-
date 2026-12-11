@@ -141,8 +141,8 @@ def render_notes_page() -> None:
     st.markdown(
         f"""
         <div class="vn-card">
-            <h4 style="margin-top:0;color:#A5B4FC;">Short Overview</h4>
-            <p style="margin-bottom:0;">{escape(notes.short_overview)}</p>
+            <h4 style="margin-top:0;color:#4338CA;">Short Overview</h4>
+            <p style="margin-bottom:0;color:#1E293B;">{escape(notes.short_overview)}</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -172,8 +172,8 @@ def render_notes_page() -> None:
                 st.markdown(
                     f"""
                     <div class="vn-card">
-                        <div style="font-weight:700;color:#A5B4FC;margin-bottom:0.25rem;">{escape(item.term)}</div>
-                        <div style="font-size:0.93rem;color:#E2E8F0;">{escape(item.definition)}</div>
+                        <div style="font-weight:700;color:#4338CA;margin-bottom:0.25rem;">{escape(item.term)}</div>
+                        <div style="font-size:0.93rem;color:#334155;">{escape(item.definition)}</div>
                     </div>
                     """,
                     unsafe_allow_html=True,
@@ -199,8 +199,8 @@ def render_notes_page() -> None:
     st.markdown(
         f"""
         <div class="vn-card">
-            <h4 style="margin-top:0;color:#6EE7B7;">Conclusion</h4>
-            <p style="margin-bottom:0;">{escape(notes.conclusion)}</p>
+            <h4 style="margin-top:0;color:#047857;">Conclusion</h4>
+            <p style="margin-bottom:0;color:#1E293B;">{escape(notes.conclusion)}</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -234,10 +234,10 @@ def render_notes_page() -> None:
                         f"""
                         <div class="vn-card">
                             <div style="display:flex;justify-content:space-between;align-items:center;">
-                                <span style="font-weight:700;color:#F8FAFC;">{escape(td.term)}</span>
+                                <span style="font-weight:700;color:#0F172A;">{escape(td.term)}</span>
                                 {render_badge(td.category)}
                             </div>
-                            <div style="font-size:0.92rem;color:#CBD5E1;margin-top:0.35rem;">{escape(td.definition)}</div>
+                            <div style="font-size:0.92rem;color:#334155;margin-top:0.35rem;">{escape(td.definition)}</div>
                         </div>
                         """,
                         unsafe_allow_html=True,
@@ -249,9 +249,9 @@ def render_notes_page() -> None:
                 st.markdown(
                     f"""
                     <div class="vn-card">
-                        <div style="font-weight:700;color:#FCD34D;">{escape(f.name)}</div>
-                        <div style="font-family:monospace;font-size:1.05rem;color:#F8FAFC;margin:0.35rem 0;">{escape(f.expression)}</div>
-                        <div style="font-size:0.9rem;color:#CBD5E1;">{escape(f.explanation)}</div>
+                        <div style="font-weight:700;color:#B45309;">{escape(f.name)}</div>
+                        <div style="font-family:monospace;font-size:1.05rem;color:#0F172A;margin:0.35rem 0;">{escape(f.expression)}</div>
+                        <div style="font-size:0.9rem;color:#334155;">{escape(f.explanation)}</div>
                     </div>
                     """,
                     unsafe_allow_html=True,

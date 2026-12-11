@@ -30,8 +30,8 @@ with st.sidebar:
             st.image(str(LOGO_PATH), width=48)
         with col_brand:
             st.markdown(
-                "<div style='font-size:1.25rem;font-weight:700;color:#F8FAFC;line-height:1.2;'>VoiceNotes AI</div>"
-                "<div style='font-size:0.78rem;color:#94A3B8;'>Listen. Understand. Learn.</div>",
+                "<div style='font-size:1.25rem;font-weight:700;color:#0F172A;line-height:1.2;'>VoiceNotes AI</div>"
+                "<div style='font-size:0.78rem;color:#64748B;'>Listen. Understand. Learn.</div>",
                 unsafe_allow_html=True,
             )
     else:

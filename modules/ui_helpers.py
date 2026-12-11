@@ -24,39 +24,40 @@ NAV_ITEMS = [
 
 
 def inject_custom_css() -> None:
-    """Apply premium dark-mode styling with rounded cards, subtle gradients, and clean spacing."""
+    """Apply clean light-mode styling with rounded cards, subtle gradients, and shadows."""
     st.markdown(
         """
         <style>
         .stApp {
-            background: radial-gradient(circle at top right, #17203A 0%, #0B1120 45%, #070B14 100%);
-            color: #F1F5F9;
+            background: radial-gradient(circle at top right, #EEF2FF 0%, #F8FAFC 45%, #F1F5F9 100%);
+            color: #0F172A;
         }
         [data-testid="stSidebar"] {
-            background: linear-gradient(180deg, #0F172A 0%, #0B1120 100%);
-            border-right: 1px solid rgba(148, 163, 184, 0.14);
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+            border-right: 1px solid #E2E8F0;
         }
         .vn-card {
-            background: linear-gradient(145deg, rgba(30, 41, 59, 0.72), rgba(15, 23, 42, 0.88));
-            border: 1px solid rgba(148, 163, 184, 0.16);
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
             border-radius: 14px;
             padding: 1.15rem 1.3rem;
-            box-shadow: 0 8px 24px rgba(2, 6, 23, 0.35);
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
             margin-bottom: 0.9rem;
-            transition: border-color 0.2s ease, transform 0.2s ease;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
         }
         .vn-card:hover {
-            border-color: rgba(99, 102, 241, 0.45);
+            border-color: rgba(79, 70, 229, 0.45);
+            box-shadow: 0 6px 20px rgba(79, 70, 229, 0.08);
         }
         .vn-metric-value {
             font-size: 2rem;
             font-weight: 700;
-            color: #F8FAFC;
+            color: #0F172A;
             line-height: 1.15;
         }
         .vn-metric-label {
             font-size: 0.85rem;
-            color: #94A3B8;
+            color: #64748B;
             text-transform: uppercase;
             letter-spacing: 0.05em;
             margin-bottom: 0.35rem;
@@ -67,39 +68,39 @@ def inject_custom_css() -> None:
             border-radius: 999px;
             font-size: 0.78rem;
             font-weight: 600;
-            background: rgba(99, 102, 241, 0.18);
-            color: #A5B4FC;
-            border: 1px solid rgba(99, 102, 241, 0.35);
+            background: #EEF2FF;
+            color: #4338CA;
+            border: 1px solid #C7D2FE;
             margin-right: 0.4rem;
             margin-bottom: 0.35rem;
         }
         .vn-badge-green {
-            background: rgba(16, 185, 129, 0.16);
-            color: #6EE7B7;
-            border-color: rgba(16, 185, 129, 0.35);
+            background: #ECFDF5;
+            color: #047857;
+            border-color: #A7F3D0;
         }
         .vn-badge-amber {
-            background: rgba(245, 158, 11, 0.16);
-            color: #FCD34D;
-            border-color: rgba(245, 158, 11, 0.35);
+            background: #FFFBEB;
+            color: #B45309;
+            border-color: #FDE68A;
         }
         .vn-hero {
-            background: linear-gradient(135deg, rgba(79, 70, 229, 0.22), rgba(15, 23, 42, 0.9));
-            border: 1px solid rgba(129, 140, 248, 0.28);
+            background: linear-gradient(135deg, #EEF2FF 0%, #FFFFFF 100%);
+            border: 1px solid #C7D2FE;
             border-radius: 16px;
             padding: 1.4rem 1.6rem;
             margin-bottom: 1.25rem;
-            box-shadow: 0 10px 30px rgba(2, 6, 23, 0.4);
+            box-shadow: 0 6px 24px rgba(79, 70, 229, 0.08);
         }
         .vn-hero h1 {
             margin: 0;
             font-size: 1.85rem;
             font-weight: 700;
-            color: #F8FAFC;
+            color: #1E1B4B;
         }
         .vn-hero p {
             margin: 0.4rem 0 0 0;
-            color: #CBD5E1;
+            color: #475569;
             font-size: 0.98rem;
         }
         .stButton > button {
