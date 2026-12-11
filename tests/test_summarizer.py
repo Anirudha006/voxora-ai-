@@ -136,6 +136,34 @@ def test_transcribe_audio_chunks_primary_mocked(monkeypatch):
     assert not res.fallback_used
 
 
+def test_transcribe_audio_chunks_fallback_on_unavailable_model(monkeypatch):
+    def fake_interactions_create(**kwargs):
+        if kwargs.get("model") == "gemini-3.5-transcribe":
+            raise RuntimeError("404 NOT_FOUND: model gemini-3.5-transcribe is not supported")
+        return SimpleNamespace(
+            output_text='{"detected_language": "Kannada + English", "transcript": "ಇಂದು ನಾವು AI ಕಲಿಯೋಣ.", "segments": []}'
+        )
+
+    mock_client = MagicMock()
+    mock_client.interactions.create.side_effect = fake_interactions_create
+    monkeypatch.setattr("modules.transcription.get_gemini_client", lambda key=None: mock_client)
+
+    chunk = AudioChunk(
+        data=b"RIFF\x00\x00\x00\x00WAVEfmt ",
+        mime_type="audio/wav",
+        extension=".wav",
+        chunk_index=0,
+        total_chunks=1,
+        start_offset_seconds=0.0,
+        duration_seconds=1.0,
+    )
+    res = transcribe_audio_chunks([chunk], language_mode="auto")
+    assert res.fallback_used is True
+    assert res.model_used == "gemini-4-hydrogen"
+    assert "gemini-3.5-transcribe" in res.fallback_notice
+    assert "ಇಂದು ನಾವು AI ಕಲಿಯೋಣ." in res.text
+
+
 def test_pdf_export_renders_kannada_and_english():
     notes = _sample_notes()
     keywords = _sample_keywords()
